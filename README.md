@@ -65,7 +65,7 @@ Coloque o arquivo `credit_risk_dataset.csv` na pasta `data/` e execute o noteboo
 
 ## 6. Organização do repositório
 
-O projeto foi desenvolvido em branches por fase (`fase/eda`, `fase/data-prep`, `fase/feature-engineering`, `fase/preparacao-modelos`, `fase/modelagem`, `fase/avaliacao`, `docs/readme`), com commits semânticos.
+O projeto foi desenvolvido em branches por fase (`fase/setup`, `fase/eda`, `fase/data-prep`, `fase/feature-engineering`, `fase/preparacao-modelos`, `fase/modelagem`, `fase/avaliacao`, `docs/readme`), com commits semânticos.
 
 ## 7. Vídeo de apresentação
 
