@@ -69,8 +69,7 @@ O projeto foi desenvolvido em branches por fase (`fase/setup`, `fase/eda`, `fase
 
 ## 7. Vídeo de apresentação
 
-[LINK DO VÍDEO]
-
+https://drive.google.com/file/d/1yXxLpQI8cmSwY7lcWPaI-MgrE6x7wa7h/view?usp=drive_link
 ## Autora
 
 Stefani Hermel
